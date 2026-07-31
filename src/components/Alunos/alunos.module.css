@@ -1,0 +1,10 @@
+.lista{
+    border: 2px solid blue;
+    margin-bottom: 5px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.lista p{
+    margin: 0;
+}
