@@ -57,7 +57,7 @@ function Contador() {
                     <button className={styles.btn} onClick={AddNum} >+</button>
                     <button className={styles.btn} onClick={RemoveNum} >-</button>
                     <button className={styles.btn} onClick={SortearNum} >Sortear</button>
-                    <button className={styles.btn} onClick={alternarAutomatico} ></button>
+                    <button className={styles.btn} onClick={alternarAutomatico} >Automático</button>
                 </div>
             </div>
         </div>

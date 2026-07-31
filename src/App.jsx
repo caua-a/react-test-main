@@ -25,9 +25,9 @@ function App() {
       <MsgUsuario nomeUsuario={'davizao'} />
       <MsgUsuario autenticado={true} nomeUsuario={'davizao'} /> */}
       {/* <UseStateHook /> */}
-      <Contador />
+      {/* <Contador /> */}
       {/* <UseEffectHook /> */}
-      {/* <Tema /> */}
+      <Tema />
     </>
 
 
