@@ -7,6 +7,7 @@ import UseStateHook from "./components/UseStateHook/UseStateHook.jsx";
 import Contador from './components/Contador/Contador.jsx';
 import UseEffectHook from './components/UseEffectHook/UseEffectHook.jsx';
 import Tema from './components/Tema/Tema.jsx'
+import Consulta from './components/ConsultaApi/ConsultaApi.jsx';
 function App() {
 
 
@@ -27,7 +28,8 @@ function App() {
       {/* <UseStateHook /> */}
       {/* <Contador /> */}
       {/* <UseEffectHook /> */}
-      <Tema />
+      {/* <Tema /> */}
+      <Consulta />
     </>
 
 
